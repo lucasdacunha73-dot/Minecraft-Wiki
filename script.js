@@ -213,3 +213,9 @@ function menuhamburguer(acao){
         estadomenu.style.display = "none";
     };
 };
+
+
+/* cadastro */
+function cadastro(){
+    window.open("cadastro.html");
+}
