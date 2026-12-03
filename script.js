@@ -217,5 +217,5 @@ function menuhamburguer(acao){
 
 /* cadastro */
 function cadastro(){
-    window.open("cadastro.html");
+    window.location.href = "cadastro.html";
 }
